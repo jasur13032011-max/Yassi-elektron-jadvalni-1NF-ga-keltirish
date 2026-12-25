@@ -1,0 +1,1 @@
+# Yassi-elektron-jadvalni-1NF-ga-keltirish
